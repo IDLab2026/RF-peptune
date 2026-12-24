@@ -1,0 +1,1 @@
+{"admission_mode":"absolute_only","allowed_action_ids":["E11D","E11Q","I13F","I13L","T12N","T12P","T12Q","T12R","T9N","T9S"],"allowed_pairs":[["I13L","T12P"],["I13L","T9N"],["I13L","T9S"]],"pair_rule":"explicit_pair_complete","parent_id":"ftv1_gabarap_0005_design_3814"}

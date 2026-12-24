@@ -1,0 +1,18 @@
+{
+  "protocol_id": "rf_peptune_clean_hard_admission_ablation_v1_20260828",
+  "maximum_mutation_depth": 4,
+  "property_query_cap_per_parent": 256,
+  "mcts": {
+    "archive_capacity": 256,
+    "archive_epsilon": 0.01,
+    "exploration_constant": 0.25,
+    "hypervolume_samples": 512,
+    "implementation": "StructureFeasibleSequenceParetoMCTS with property-only feasibility",
+    "infeasible_exploration_rate": 0.15,
+    "maximum_tree_depth": 4,
+    "progressive_widening_alpha": 0.5,
+    "progressive_widening_k": 1.5,
+    "quality_key_uses_structure_evidence": false,
+    "search_prior_for_every_reachable_state": 1.0
+  }
+}
