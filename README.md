@@ -1,6 +1,6 @@
 # RF-PepTune
 
-Code for *Structural gating and endpoint selection balance pose retention and property optimization in macrocyclic peptides*. RF-PepTune uses two AF-Multimer parameterizations to compile action-compatibility graphs, then compares four structural admission policies and two endpoint readouts on 494 parent macrocycles across MCL1, MDM2, and GABARAP. Boltz-2 supplies out-of-loop geometry.
+Code for *Computational benchmark of structural gating and endpoint selection in macrocyclic peptides*. RF-PepTune uses two AF-Multimer parameterizations to compile action-compatibility graphs, then compares four structural admission policies and two endpoint readouts on 494 parent macrocycles across MCL1, MDM2, and GABARAP. Boltz-2 supplies out-of-loop geometry.
 
 ## Setup
 
@@ -79,7 +79,7 @@ The feasibility pool consists of scored depth ≥2 states with minimum raw delta
 
 ## Source data and figures
 
-Full-cohort reproduction requires the processed benchmark archive described in the manuscript's Data Availability statement. Point the scripts to its source-data directory and keep table names intact. Table keys used by the public examples are lower-case analysis keys. Search input additionally requires the parent-level frozen calibration, property-scored singles, and graph or AF screening tables. Use `scripts/replay_readouts.py --candidates ALL_CANDIDATES.csv --out ENDPOINTS.csv` for direct endpoint replay. Add `--perm-directed` when the table contains W1-only trajectories. For the expansion cohort, the final paper distinguishes public candidate-level coverage from verification of the archived summaries.
+Full-cohort reproduction requires the processed benchmark archive deposited on Zenodo (`https://doi.org/10.5281/zenodo.25789357`, CC BY 4.0) as described in the manuscript's Data Availability statement. Point the scripts to its source-data directory and keep table names intact. Table keys used by the public examples are lower-case analysis keys. Search input additionally requires the parent-level frozen calibration, property-scored singles, and graph or AF screening tables. Use `scripts/replay_readouts.py --candidates ALL_CANDIDATES.csv --out ENDPOINTS.csv` for direct endpoint replay. Add `--perm-directed` when the table contains W1-only trajectories. The benchmark archive includes candidate-level trajectories for all 494 parents (both the 334-parent original cohort and the 160-parent expansion cohort) together with a standalone CPU verifier (`VERIFY_ALL.py`).
 
 ```sh
 python scripts/paired_statistics.py \
@@ -98,3 +98,5 @@ python scripts/plot_archived_figures.py --source-data SOURCE_DATA \
 The manuscript panel script redraws selected numerical panels from Figs. 2–5 and Supplementary Fig. 8. The archived figure script reproduces the local figure generator's six main and seven supplementary figures. The final manuscript reorganized some of those panels. See [SOURCE_AUDIT.md](SOURCE_AUDIT.md) for the exact verification scope and [MANIFEST.txt](MANIFEST.txt) for the file list.
 
 The optional upstream reference panel for assay-length coverage is CycPeptMPDB. The release includes source code and two small replay examples. Obtain all model weights, full prediction structures, full calibration and benchmark tables separately.
+
+
